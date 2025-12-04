@@ -1,0 +1,195 @@
+<!doctype html>
+<!-- Declaração do tipo de documento HTML5 -->
+<html lang="pt-PT">
+<head>
+  <!-- Codificação de caracteres -->
+  <meta charset="utf-8" />
+
+  <!-- Configuração para dispositivos móveis / responsive -->
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <!-- Título da página -->
+  <title>Stand F1 — Protótipos & Inovação</title>
+
+  <!-- Bootstrap 5 (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonte Inter (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Cor do tema para navegadores móveis -->
+  <meta name="theme-color" content="#0b1220">
+</head>
+
+<body class="bg-dark text-light">
+  <!-- Corpo escuro com texto claro -->
+
+  <!-- Link de acessibilidade para saltar diretamente ao conteúdo -->
+  <a class="skip-link sr-only-focusable" href="#main">Saltar para o conteúdo</a>
+
+  <!-- ====================== NAVBAR ====================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom" aria-label="Navegação principal">
+      <div class="container">
+
+        <!-- Logótipo + Nome -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="images/logo.png" alt="Logótipo do Stand F1" width="36" height="36" class="me-2">
+          <span>Stand F1</span>
+        </a>
+
+        <!-- Botão para menu colapsado em ecrãs pequenos -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu de navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu de navegação -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link active" href="stand.html">Projeto/Stand</a></li>
+            <li class="nav-item"><a class="nav-link" href="partners.html">Parceiros</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ====================== CONTEÚDO PRINCIPAL ====================== -->
+  <main id="main" class="container py-5" tabindex="-1" role="main">
+    <!-- tabindex permite que o foco vá diretamente aqui após o skip link -->
+
+    <!-- Cabeçalho da página -->
+    <header class="text-center mb-5">
+      <h1 class="display-6 fw-bold">Stand F1 — Protótipos Ecológicos</h1>
+      <p class="lead text-muted">
+        Apresentação dos nossos modelos experimentais de Fórmula 1 movidos a biocombustível de batata.
+      </p>
+    </header>
+
+    <!-- ====================== GALERIA DE PROTÓTIPOS ====================== -->
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading" class="h4 mb-4">Protótipos em Exposição</h2>
+
+      <div class="row g-4">
+
+        <!-- Protótipo 1 -->
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-secondary text-light h-100 shadow">
+            <img src="images/f1eco1.jpg" class="card-img-top" alt="Protótipo F1 Eco-One em pista">
+            <div class="card-body">
+              <h3 class="h6 card-title">F1 Eco-One</h3>
+              <p class="card-text">
+                Primeiro modelo movido a biocombustível de batata. Equilíbrio entre potência e eficiência energética.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Protótipo 2 -->
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-secondary text-light h-100 shadow">
+            <img src="images/f1eco2.jpg" class="card-img-top" alt="Protótipo F1 Spud-Racer em circuito urbano">
+            <div class="card-body">
+              <h3 class="h6 card-title">F1 Spud-Racer</h3>
+              <p class="card-text">
+                Design aerodinâmico otimizado. Utiliza biocombustível refinado a partir de amido de batata concentrado.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Protótipo 3 -->
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-secondary text-light h-100 shadow">
+            <img src="images/f1eco3.jpg" class="card-img-top" alt="Protótipo F1 Volt-Tuber em laboratório de testes">
+            <div class="card-body">
+              <h3 class="h6 card-title">F1 Volt-Tuber</h3>
+              <p class="card-text">
+                Modelo híbrido que combina energia elétrica com biocombustível de batata desidratada.
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ====================== SECÇÃO DE INOVAÇÃO ====================== -->
+    <section class="mt-5" aria-labelledby="innovation-heading">
+      <h2 id="innovation-heading" class="h4 mb-3">Inovação Tecnológica</h2>
+
+      <p>
+        O projeto <strong>Stand F1</strong> demonstra como a energia limpa e a engenharia de precisão podem coexistir.
+        Os nossos protótipos são construídos com materiais recicláveis, motores otimizados para baixa emissão e
+        biocombustíveis produzidos localmente, reduzindo a pegada de carbono da competição automóvel.
+      </p>
+
+      <p>
+        Os testes realizados no <em>Laboratório de Termodinâmica Aplicada</em> indicam uma eficiência energética 23%
+        superior à média dos combustíveis sintéticos tradicionais — provando que até uma batata pode fazer história na pista.
+      </p>
+    </section>
+
+    <!-- ====================== VÍDEO DEMONSTRATIVO ====================== -->
+    <section class="mt-5 text-center" aria-labelledby="video-heading">
+      <h2 id="video-heading" class="h4 mb-4">Demonstração em Vídeo</h2>
+
+      <!-- Wrapper responsivo Bootstrap para vídeo 16:9 -->
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/JBUubS9eBIk"
+          title="Experimento de biocombustível — energia sustentável"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="mt-3 text-muted small">
+        Este vídeo apresenta uma experiência real com biocombustíveis obtidos a partir de diferentes fontes orgânicas,
+        incluindo batatas. Ele demonstra os princípios da conversão de biomassa em energia limpa — a base do conceito do
+        <strong>Projeto Ingratidão Térmica das Batatas</strong> e dos nossos protótipos de Fórmula 1 ecológicos.
+      </p>
+    </section>
+
+    <!-- Botão para voltar à página inicial -->
+    <div class="text-center mt-5">
+      <a href="index.html" class="btn btn-outline-light btn-lg" title="Voltar à página inicial">
+        ← Voltar à Página Inicial
+      </a>
+    </div>
+
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="bg-black text-muted py-3 mt-auto border-top">
+    <div class="container small d-flex justify-content-between flex-wrap">
+
+      <!-- Ano atualizado dinamicamente -->
+      <div>© <span id="year"></span> Laboratório Fictício — Stand F1</div>
+
+      <!-- Links rápidos -->
+      <div>
+        <a href="index.html" class="link-light text-decoration-none">Início</a>
+        <a href="partners.html" class="link-light text-decoration-none">Parceiros</a>
+        <a href="contact.html" class="link-light text-decoration-none">Contacto</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (inclui Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script para atualizar automaticamente o ano no footer -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

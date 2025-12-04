@@ -1,0 +1,184 @@
+<!doctype html>
+<!-- Define o tipo de documento HTML5 -->
+<html lang="pt-PT">
+<head>
+  <!-- Codificação de caracteres -->
+  <meta charset="utf-8">
+
+  <!-- Layout responsivo para dispositivos móveis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Título da página -->
+  <title>Stand F1 — Projeto Ingratidão Térmica das Batatas</title>
+
+  <!-- Bootstrap 5 CDN - estilos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font usada no design -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilo personalizado -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Cor da barra do navegador em dispositivos móveis -->
+  <meta name="theme-color" content="#0b1220">
+</head>
+
+<!-- Corpo do documento: fundo escuro, texto claro, ocupa toda a altura -->
+<body class="bg-dark text-light d-flex flex-column min-vh-100">
+
+  <!-- Link de acessibilidade para saltar diretamente para o conteúdo principal -->
+  <a class="visually-hidden-focusable" href="#main">Saltar para o conteúdo</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom" aria-label="Navegação principal">
+      <div class="container">
+
+        <!-- Logótipo + nome do site -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="images/logo.png" alt="Logótipo do Stand F1" width="36" height="36" class="me-2">
+          <span>Stand F1</span>
+        </a>
+
+        <!-- Botão de menu (hamburger) para mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu de navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links de navegação -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <!-- Página ativa -->
+            <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="stand.html">Projeto/Stand</a></li>
+            <li class="nav-item"><a class="nav-link" href="partners.html">Parceiros</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+  <!-- tabindex="-1" ajuda na acessibilidade quando navegamos com "skip link" -->
+  <main id="main" class="container py-5 flex-grow-1" tabindex="-1" role="main">
+    
+    <!-- ========== HERO SECTION (introdução principal) ========== -->
+    <section class="hero mb-5">
+      <div class="row align-items-center">
+
+        <!-- Texto principal do hero -->
+        <div class="col-md-6">
+          <h1 class="display-6 fw-bold">Stand F1 — Ingratidão Térmica das Batatas</h1>
+          <p>
+            Combinando humor científico e inovação tecnológica, o projeto demonstra como até os alimentos
+            mais humildes podem impulsionar o futuro da mobilidade verde.
+          </p>
+
+          <!-- Botões CTA (call to action) -->
+          <p>
+            <a class="btn btn-primary me-2" href="stand.html">Ver stand</a>
+            <a class="btn btn-outline-light" href="#team">Conhecer a equipa</a>
+          </p>
+        </div>
+    </section>
+
+    <!-- ========== SECÇÃO: Sobre o Projeto ========== -->
+    <section id="about" class="mb-5">
+      <h2 class="h4 mb-3">Sobre o Projeto</h2>
+
+      <p>
+        O projeto <strong>“Ingratidão Térmica das Batatas”</strong> é uma iniciativa de investigação aplicada
+        desenvolvida pelo laboratório <em>Stand F1</em>, dedicada ao estudo da transformação da biomassa vegetal — 
+        especialmente a batata — em biocombustíveis ecológicos capazes de alimentar motores de alta performance.
+      </p>
+
+      <p>
+        Esta investigação combina princípios de <strong>termodinâmica</strong>,
+        <strong>engenharia química</strong> e <strong>ciência ambiental</strong>,
+        procurando soluções inovadoras que conciliem desempenho energético e sustentabilidade ambiental.
+      </p>
+
+      <!-- Nota legal / aviso educativo -->
+      <p class="small text-muted mb-0">
+        Nota: projeto ficcional — desenvolvido para fins educativos, criativos e de demonstração de competências
+        em desenvolvimento web (HTML5, CSS3, JavaScript e Bootstrap 5).
+      </p>
+    </section>
+
+    <!-- ========== SECÇÃO: Equipa ========== -->
+    <section id="team" aria-labelledby="team-heading" class="mb-5">
+      <h2 id="team-heading" class="h4 mb-3">Equipa do Projeto</h2>
+
+      <div class="row g-4">
+        <!-- Membro da equipa -->
+        <article class="col-12 col-sm-6 col-lg-4" aria-labelledby="member1-name">
+
+          <div class="card bg-secondary text-light h-100 shadow">
+
+            <div class="card-body">
+              <h3 id="member1-name" class="card-title h6">Carlos Tato</h3>
+              <p class="card-text">Investigador Principal - Estudante de Engenharia Informática</p>
+            </div>
+
+            <div class="card-body">
+              <h3 id="member2-name" class="card-title h6">Diogo Santos</h3>
+              <p class="card-text">Investigador Principal - Estudante de Engenharia Informática</p>
+            </div>
+
+            <!-- Lista com contactos e funções -->
+            <ul class="list-group list-group-flush bg-transparent">
+              <li class="list-group-item bg-transparent text-light">
+                Email:
+                <a href="mailto:carlinhosantoniotato@gmail.com"
+                   class="link-light text-decoration-none">
+                  carlinhosantoniotato@gmail.com
+                </a>
+                 <a href="mailto:diogosantos123456789101111.com"
+                   class="link-light text-decoration-none">
+                  diogosantos123456789101111.com
+                </a>
+              </li>
+
+              <li class="list-group-item bg-transparent text-light">
+                Função: Coordenadores do projeto e responsáveis pela implementação técnica.
+              </li>
+            </ul>
+          </div>
+
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-black text-muted py-3 border-top">
+    <div class="container small d-flex justify-content-between flex-wrap">
+
+      <!-- Ano atualizado automaticamente por JavaScript -->
+      <div>© <span id="year"></span> Laboratório Fictício — Stand F1</div>
+
+      <!-- Links úteis -->
+      <div>
+        <a href="stand.html" class="link-light text-decoration-none">Projeto/Stand</a>
+        <a href="partners.html" class="link-light text-decoration-none">Parceiros</a>
+        <a href="contact.html" class="link-light text-decoration-none">Contacto</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script simples para atualizar o ano -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
