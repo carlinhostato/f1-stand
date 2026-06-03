@@ -1,30 +1,40 @@
-# Stand F1 — Projeto (instruções)
+# F1 Stand — Project (Instructions)
 
-## Como executar localmente
-1. Abre a pasta `f1-stand` no teu editor (VS Code recomendado).
-2. Servir os ficheiros:
-   - Opção A (rápida): abre `index.html` no navegador (duplo clique).
-   - Opção B (recomendada): instala a extensão **Live Server** no VS Code e clica em *Open with Live Server* (abre em http://127.0.0.1:5500).
-   - Opção C (sem extensão): se tens Node.js instalado, corre:
-     ```
+## How to Run Locally
+
+1. Open the `f1-stand` folder in your editor (VS Code recommended).
+2. Serve the files:
+
+   * **Option A (quick):** Open `index.html` in your browser (double-click).
+   * **Option B (recommended):** Install the **Live Server** extension in VS Code and click **Open with Live Server** (it will open at `http://127.0.0.1:5500`).
+   * **Option C (without extensions):** If you have Node.js installed, run:
+
+     ```bash
      npx http-server -c-1
      ```
-     e abre o URL mostrado.
 
-## Se usares TypeScript
-- Este exemplo está em JavaScript. Se preferires TypeScript, compila `script.ts` para `js/script.js` com `tsc`.
+     Then open the URL displayed in the terminal.
 
-## Validar HTML & CSS
-- HTML5: usa o validador W3C (https://validator.w3.org/) — carrega cada página (.html) para validar.
-- CSS3: usa o validador CSS do W3C (https://jigsaw.w3.org/css-validator/) — carrega `css/style.css`.
+## If You Use TypeScript
 
-## Acessibilidade
-- Há um link "Saltar para o conteúdo", contraste melhorado, foco visível e labels em formulários.
-- Para auditoria automática usa o Lighthouse (Chrome DevTools) ou WAVE.
+* This example is written in JavaScript. If you prefer TypeScript, compile `script.ts` to `js/script.js` using `tsc`.
 
-## Empacotar (.zip)
-- Seleciona a pasta `f1-stand` e compacta (clicar direito → Enviar para → Pasta compactada) — entregar `f1-stand.zip`.
+## Validate HTML & CSS
 
-## Observações
-- Substitui as imagens em `images/` por imagens de uso livre.
-- Se for necessário hospedar: GitHub Pages ou Netlify servem bem páginas estáticas.
+* **HTML5:** Use the W3C Validator (https://validator.w3.org/) and upload each `.html` page for validation.
+* **CSS3:** Use the W3C CSS Validator (https://jigsaw.w3.org/css-validator/) and upload `css/style.css`.
+
+## Accessibility
+
+* The project includes a **"Skip to Content"** link, improved color contrast, visible focus indicators, and properly labeled form fields.
+* For automated accessibility audits, use **Lighthouse** (Chrome DevTools) or **WAVE**.
+
+## Packaging (.zip)
+
+* Select the `f1-stand` folder and compress it (right-click → **Send to → Compressed (zipped) folder**).
+* Submit the file as `f1-stand.zip`.
+
+## Notes
+
+* Replace the images in the `images/` folder with royalty-free or properly licensed images.
+* If hosting is required, **GitHub Pages** or **Netlify** are excellent options for static websites.
